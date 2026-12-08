@@ -33,8 +33,7 @@ const positive = [
   ['search', () => client.search({ q: 'bitcoin', limit: 3 })],
   ['priceConverter', () => client.priceConverter({ base_currency_id: 'btc-bitcoin', quote_currency_id: 'usd-us-dollars', amount: 1 })],
   ['getTags', () => client.getTags()],
-  ['getTag', () => client.getTag('blockchain-service')],
-  ['getPeople', () => client.getPeople('satoshi-kobayashi')]
+  ['getTag', () => client.getTag('blockchain-service')]
 ]
 
 const negative = [

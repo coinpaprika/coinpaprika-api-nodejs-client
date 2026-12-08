@@ -3,6 +3,11 @@
 All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.0] - 2026-12-08
+
+### Deprecated
+- **`getPeople(personId)` is deprecated.** The CoinPaprika API no longer serves `GET /v1/people/{id}`: requests for it, such as `/v1/people/vitalik-buterin`, return 404. The method stays in this release so existing code still compiles, is marked `@deprecated` in the code and the TypeScript typings, and will be removed in the next major version. `search` still returns a `people` array, and `getCoin` still returns a `team` array, so use those for people data. The person lookup is also removed from the README and the smoke example.
+
 ## [3.0.1] - 2026-10-21
 
 ### Fixed (security)

@@ -170,6 +170,10 @@ class CoinpaprikaAPI {
     return this._request({ path: '/coins/mappings', query: params })
   }
 
+  /**
+   * @deprecated The CoinPaprika API no longer serves GET /v1/people/{id}, so this call fails
+   * with a 404. It will be removed in the next major version.
+   */
   getPeople (personId) {
     if (!personId) throw new Error('personId is required')
     return this._request({ path: `/people/${seg(personId)}` })
