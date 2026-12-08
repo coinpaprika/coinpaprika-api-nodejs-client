@@ -120,6 +120,10 @@ declare class CoinpaprikaAPI {
   getCoinMarkets (coinId: string, params?: CoinpaprikaAPI.MarketsParams): Promise<any>
   getCoinsMappings (params?: CoinpaprikaAPI.MappingsParams): Promise<any>
 
+  /**
+   * @deprecated The CoinPaprika API no longer serves GET /v1/people/{id}, so this call fails
+   * with a 404. It will be removed in the next major version.
+   */
   getPeople (personId: string): Promise<any>
 
   getTags (params?: CoinpaprikaAPI.TagsParams): Promise<any>

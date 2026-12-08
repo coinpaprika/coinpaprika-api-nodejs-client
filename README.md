@@ -164,7 +164,6 @@ client.getHistoricalByContract('eth-ethereum', '0xdac1...', { start: '2024-01-01
 ```js
 client.search({ q: 'bitcoin', c: 'currencies', limit: 10 })
 client.priceConverter({ base_currency_id: 'btc-bitcoin', quote_currency_id: 'usd-us-dollars', amount: 1 })
-client.getPeople('satoshi-kobayashi')                 // Person details
 client.getTags()                                      // List tags
 client.getTag('blockchain-service')                   // Tag details
 client.getKeyInfo()                                   // API key info (requires key)
