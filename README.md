@@ -50,7 +50,7 @@ const client = new CoinpaprikaAPI({ apiKey: process.env.COINPAPRIKA_KEY });
 const markets = await client.getCoinMarkets('btc-bitcoin', { quotes: ['USD', 'BTC'] });
 ```
 
-Check out the [Coinpaprika API documentation](https://api.coinpaprika.com/) for more information!
+Check out the [Coinpaprika API documentation](https://docs.coinpaprika.com) for more information!
 
 ## Configuration
 
